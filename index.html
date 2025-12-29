@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fredrick Mwatha Mwangi — Data Scientist & Analyst</title>
+  <meta name="description" content="Fredrick Mwatha Mwangi — Data Scientist & Analyst. Skills: Data visualization, EDA, Machine learning." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="https://via.placeholder.com/32" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Fredrick M. Mwangi</a>
+      <nav class="nav" id="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button id="menuToggle" class="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+         <h1>Hi, I'm <span class="accent">Fredrick Mwatha Mwangi</span></h1>
+          <p class="lead">Data Scientist & Analyst — I turn data into insight using visualization, exploratory data analysis (EDA) and machine learning.</p>
+          <p class="cta-row">
+            <a class="btn" href="#projects">See work</a>
+            <a class="btn muted" href="#contact">Contact me</a>
+          </p>
+       
+        </div>
+        <div class="hero-photo">
+          <img src="d:\data analysis portforlio\files\IMG_20250808_132435_549.jpg" alt="Fredrick Mwatha Mwangi — profile photo" onerror="this.src='https://via.placeholder.com/300x300?text=Fredrick'">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>I'm Fredrick Mwatha Mwangi, a data scientist and analyst focused on extracting actionable insights from complex datasets. I enjoy building clear visualizations, performing thorough exploratory data analysis, and developing predictive models that solve real problems.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project">
+            <img src="https://via.placeholder.com/600x360?text=Project+1" alt="Project 1">
+            <div class="project-body">
+              <h3>Project One</h3>
+              <p>Short description of the project — the problem, tools used, and outcome.</p>
+              <p class="project-links">
+                <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn small muted" href="#" target="_blank" rel="noopener">Code</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="https://via.placeholder.com/600x360?text=Project+2" alt="Project 2">
+            <div class="project-body">
+              <h3>Project Two</h3>
+              <p>Short description of the project.</p>
+              <p class="project-links">
+                <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn small muted" href="#" target="_blank" rel="noopener">Code</a>
+              </p>
+            </div>
+          </article>
+
+          <article class="project">
+            <img src="https://via.placeholder.com/600x360?text=Project+3" alt="Project 3">
+            <div class="project-body">
+              <h3>Project Three</h3>
+              <p>Short description of the project.</p>
+              <p class="project-links">
+                <a class="btn small" href="#" target="_blank" rel="noopener">Live</a>
+                <a class="btn small muted" href="#" target="_blank" rel="noopener">Code</a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <p>Primary focus areas:</p>
+        <ul>
+          <li>Data visualization</li>
+          <li>Exploratory data analysis (EDA)</li>
+          <li>Machine learning (supervised & unsupervised)</li>
+        </ul>
+        <p>Other tools & libraries you can list (optional): Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SQL</p>
+
+        <div class="skills">
+          <span>Data visualization</span><span>EDA</span><span>Machine Learning</span><span>Python</span><span>SQL</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>If you'd like to discuss job opportunities or projects, email me at <a id="emailLink" href="mailto:mwathafredrick@gmail.com">mwathafredrick@gmail.com</a> or connect on LinkedIn.</p>
+          <p class="socials">
+            <a id="githubLink" href="#" target="_blank" rel="noopener">GitHub</a> ·
+            <a id="linkedinLink" href="#" target="_blank" rel="noopener">LinkedIn</a>
+          </p>
+        </div>
+
+        <form class="contact-form" action="mailto:your-email@example.com" method="post" enctype="text/plain">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="6" required></textarea>
+          </label>
+          <p><button class="btn" type="submit">Send</button></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Fredrick Mwatha Mwangi — Data Scientist & Analyst.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
